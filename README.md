@@ -50,6 +50,19 @@ git clone https://github.com/Mujtaba11Riu/Android-Development-.git
 3. Allow Gradle to sync.
 4. Run the application on an emulator or Android device.
 
+
+## 📥 Download APK
+
+[⬇️ Download SalamApp.apk (v1.0)](https://github.com/Mujtaba11Riu/Android-Development-/releases/download/v1.0/SalamApp.apk)
+
+Sare releases yahan dekho: [Releases](https://github.com/Mujtaba11Riu/Android-Development-/releases)
+
+> **Install karne ka tareeqa:** APK download karke phone mein kholo. "Install unknown apps" allow karna hoga. Agar Play Protect warning de to **Install anyway** dabayein, kyunke app Play Store se nahi hai.
+
+
+
+
+
 ## 👨‍💻 Developer
 
 **Syed Mujtaba Zaidi**
