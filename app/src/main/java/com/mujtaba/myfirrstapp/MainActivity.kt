@@ -1,0 +1,41 @@
+package com.mujtaba.myfirrstapp
+
+import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+
+class MainActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContentView(R.layout.activity_main)
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
+
+        val tvMessage = findViewById<TextView>(R.id.tvMessage)
+        val btnSalam = findViewById<Button>(R.id.btnSalam)
+        val btnNaam = findViewById<Button>(R.id.btnNaam)
+        val btnReset = findViewById<Button>(R.id.btnReset)
+
+        btnSalam.setOnClickListener {
+            tvMessage.text = "Walaikum Assalam! Kaise ho? 😊"
+        }
+
+        btnNaam.setOnClickListener {
+            tvMessage.text = "Mera naam Mujtaba hai"
+            Toast.makeText(this, "Naam dikha diya!", Toast.LENGTH_SHORT).show()
+        }
+
+        btnReset.setOnClickListener {
+            tvMessage.setText(R.string.intro_text)
+        }
+    }
+}

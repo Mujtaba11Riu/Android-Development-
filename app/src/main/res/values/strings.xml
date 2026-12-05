@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My First App</string>
+    <string name="welcome_message">Assalam-o-Alaikum!</string>
+    <string name="intro_text">Yeh meri pehli Android app hai. Neeche wale buttons dabao!</string>
+    <string name="btn_salam">Salam Karo</string>
+    <string name="btn_naam">Naam Dikhao</string>
+    <string name="btn_reset">Reset</string>
+</resources>
